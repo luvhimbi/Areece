@@ -102,6 +102,45 @@
     font-size: 0.7rem;
     letter-spacing: 3px;
     margin-bottom: 20px;
+}/* THE BUTTON MOBILE FIX */
+.hero-button-group {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+/* Logic for Mobile Devices */
+@media (max-width: 768px) {
+    .hero-button-group {
+        flex-direction: column; /* Force stack so they don't go off-screen */
+        width: 100%;
+        padding: 0 10px;
+    }
+
+    .hero-button-group a {
+        width: 100%; /* Link fills the container width */
+        display: flex;
+        justify-content: center;
+    }
+
+    .matrix-btn {
+        width: 100% !important; /* Button fills the Link */
+        max-width: 320px; /* Prevents it from looking too stretched */
+        font-size: 0.75rem !important; /* Slightly smaller text for long words */
+        letter-spacing: 1px !important;
+        white-space: nowrap; /* Keeps "VIEW_DISCOGRAPHY" on one line */
+        padding: 1rem 0.5rem !important;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .sub-btn {
+        font-size: 0.7rem !important;
+        margin-top: 5px;
+    }
 }
 
 .dot {

@@ -447,7 +447,7 @@ const AlbumDetail: FC = () => {
         // 2016: THE GENESIS
         "PRD-2016": {
             title: "PARADISE",
-            spotifyId: "06sKNMeycoEyTQKy4bnOKs",
+            spotifyId: "1ToHELlXc9LnPqBRLLMfGm",
             year: "2016",
             status: "LEGACY_NODE",
             songs: [
