@@ -1,0 +1,70 @@
+.decryption-page {
+    background: #000;
+    color: #fff;
+}
+
+.text-green { color: #00ff41; font-family: 'JetBrains Mono', monospace; }
+
+.spotify-embed {
+    border: 1px solid #00ff41;
+    box-shadow: 0 0 15px rgba(0, 255, 65, 0.2);
+}
+
+.terminal-log {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.75rem;
+    color: #444;
+}
+
+.song-item {
+    border-bottom: 1px solid #111;
+    padding: 20px 0;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.song-item:hover { border-color: #00ff41; }
+
+.song-item.active .song-title {
+    color: #00ff41;
+    text-shadow: 0 0 10px rgba(0, 255, 65, 0.5);
+}
+
+.song-number {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.7rem;
+    color: #555;
+    display: block;
+}
+
+.song-title {
+    font-family: 'Inter', sans-serif;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.song-breakdown {
+    margin-top: 15px;
+    font-family: 'Inter', sans-serif;
+    color: #aaa;
+    line-height: 1.6;
+    border-left: 2px solid #00ff41;
+    padding-left: 20px;
+    animation: fadeIn 0.5s ease;
+}
+/* Unique glow for FMT-2017 theme */
+[data-album-id="FMT-2017"] .track-row:hover {
+    border-left: 3px solid #00ff41;
+    padding-left: 10px;
+    background: linear-gradient(90deg, rgba(0, 255, 65, 0.1) 0%, transparent 100%);
+}
+
+.italic {
+    font-style: italic;
+    opacity: 0.7;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateX(-10px); }
+    to { opacity: 1; transform: translateX(0); }
+}

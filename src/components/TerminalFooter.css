@@ -1,0 +1,93 @@
+.terminal-footer {
+    background-color: #000;
+    color: #444;
+    position: relative;
+    z-index: 10;
+}
+
+.text-green { color: #00ff41; }
+.mono { font-family: 'JetBrains Mono', monospace; }
+.x-small { font-size: 0.7rem; letter-spacing: 1px; }
+
+.f-link {
+    color: #666;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.f-link:hover {
+    color: #00ff41;
+    text-shadow: 0 0 8px #00ff41;
+}
+
+.node-icon {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.8rem;
+    padding: 2px 8px;
+    border: 1px solid #222;
+    margin: 0 5px;
+    transition: 0.2s;
+}
+
+.node-icon:hover {
+    background: #00ff41;
+    color: #000;
+    border-color: #00ff41;
+}
+
+.terminal-prompt {
+    background: #050505;
+    padding: 15px;
+    border: 1px solid #111;
+    display: inline-block;
+    text-align: left;
+    min-width: 200px;
+}
+
+.blink {
+    animation: blink-anim 1s infinite;
+    color: #00ff41;
+}
+
+@keyframes blink-anim {
+    50% { opacity: 0; }
+}
+
+.footer-brand {
+    font-size: 1.2rem;
+    letter-spacing: -1px;
+}.disclaimer-box {
+     background: rgba(255, 255, 255, 0.02);
+     border-radius: 4px;
+     max-width: 800px;
+     margin: 0 auto;
+     line-height: 1.6;
+ }
+
+.disclaimer-box span.text-white {
+    letter-spacing: 1px;
+}
+
+/* Ensure footer links work well with React Router */
+.f-link {
+    color: #666;
+    text-decoration: none;
+    transition: 0.3s;
+    border-bottom: 1px solid transparent;
+}
+
+.f-link:hover {
+    color: #00ff41;
+    border-bottom: 1px solid #00ff41;
+}
+
+.terminal-footer .container {
+    opacity: 0.8;
+}.border-green {
+     border: 1px solid rgba(0, 255, 65, 0.4) !important;
+     box-shadow: 0 0 15px rgba(0, 255, 65, 0.1);
+     background: rgba(0, 20, 0, 0.4);
+ }
+.small { font-size: 0.85rem; }

@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;700&family=Inter:wght@400;900&display=swap');
+
+.areece-navbar {
+    background: rgba(0, 0, 0, 0.95) !important;
+    backdrop-filter: blur(10px); /* Frosted glass effect */
+    border-bottom: 1px solid rgba(0, 255, 65, 0.15); /* Subtle Matrix green border */
+    padding: 1.5rem 0;
+}
+
+.areece-brand {
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 700;
+    letter-spacing: 5px;
+    color: #ffffff !important;
+    font-size: 1.5rem;
+}
+
+.cursor {
+    color: #00ff41; /* The Matrix Green */
+    animation: blink 1s infinite;
+}
+
+.matrix-link {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.85rem;
+    color: #888 !important;
+    text-transform: uppercase;
+    transition: all 0.4s ease;
+    padding: 0 1.5rem !important;
+}
+
+.link-num {
+    color: #00ff41;
+    font-size: 0.6rem;
+    vertical-align: top;
+    margin-right: 4px;
+}
+
+.matrix-link:hover {
+    color: #00ff41 !important;
+    text-shadow: 0 0 8px rgba(0, 255, 65, 0.6);
+}
+
+/* Blinking Cursor Animation */
+@keyframes blink {
+    0% { opacity: 0; }
+    50% { opacity: 1; }
+    100% { opacity: 0; }
+}
+
+/* Removing the default mobile toggle border */
+.navbar-toggler {
+    border: none !important;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none !important;
+}

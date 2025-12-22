@@ -1,0 +1,159 @@
+.archive-page-full {
+    background-color: #000;
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+    overflow-x: hidden;
+    color: #e0e0e0;
+}
+
+.content-wrapper {
+    position: relative;
+    z-index: 2;
+    background: transparent;
+}
+
+.mono { font-family: 'JetBrains Mono', monospace; }
+.text-green { color: #00ff41 !important; }
+
+.dossier-id {
+    font-weight: 900;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    color: #fff;
+    letter-spacing: -2px;
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+}
+
+.scan-status {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.section-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.85rem;
+    color: #00ff41;
+    margin-bottom: 25px;
+    display: inline-block;
+    border-bottom: 1px solid rgba(0, 255, 65, 0.3);
+}
+
+.bio-text {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.9);
+}
+
+/* Timeline */
+.timeline-container {
+    border-left: 2px solid #1a1a1a;
+    padding-left: 30px;
+    margin-top: 40px;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 45px;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -36px;
+    top: 6px;
+    width: 12px;
+    height: 12px;
+    background: #00ff41;
+    border-radius: 50%;
+    box-shadow: 0 0 15px #00ff41;
+}
+
+.time-year {
+    font-family: 'JetBrains Mono', monospace;
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.event-name {
+    color: #fff;
+    font-size: 1.1rem;
+    margin-top: 5px;
+    letter-spacing: 1px;
+}
+
+.event-desc {
+    color: #888;
+    font-size: 0.95rem;
+    margin-top: 8px;
+}
+
+/* Stats Box */
+.stats-box {
+    background: rgba(10, 10, 10, 0.95);
+    border: 1px solid #222;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+}
+
+.stat-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #1a1a1a;
+    font-family: 'JetBrains Mono', monospace;
+}
+
+.stat-label { color: #555; font-size: 0.8rem; }
+.stat-value { font-size: 0.9rem; }
+
+.power-bar {
+    width: 100px;
+    height: 4px;
+    background: #111;
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.fill {
+    height: 100%;
+    background: #00ff41;
+    box-shadow: 0 0 10px #00ff41;
+}
+
+.matrix-quote {
+    border-left: 3px solid #00ff41;
+    padding-left: 20px;
+    color: #fff;
+    font-style: italic;
+    font-size: 1.1rem;
+}
+
+.matrix-hr {
+    border-color: #00ff41;
+    opacity: 0.1;
+}
+
+/* Terminal Footer */
+.terminal-footer {
+    background: rgba(0,0,0,0.8);
+    position: relative;
+    z-index: 3;
+}
+
+.blink {
+    animation: blinker 1s linear infinite;
+}
+
+@keyframes blinker {
+    50% { opacity: 0; }
+}
+
+/* Responsive Fixes */
+@media (max-width: 991px) {
+    .dossier-id { text-align: center; }
+    .scan-status { text-align: center; margin-top: 10px; }
+}

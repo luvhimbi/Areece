@@ -1,0 +1,145 @@
+.music-page-wrapper {
+    background-color: #000000 !important; /* Pure Black Background */
+    min-height: 100vh;
+    color: #ffffff;
+    padding-top: 60px;
+}
+
+.db-title {
+    font-family: 'Inter', sans-serif;
+    font-weight: 900;
+    font-size: 3.5rem;
+    letter-spacing: -4px;
+    color: #ffffff;
+    text-transform: uppercase;
+}
+
+.db-subtitle {
+    font-family: 'JetBrains Mono', monospace;
+    color: #444;
+    font-size: 0.9rem;
+}
+
+.status-bar {
+    font-family: 'JetBrains Mono', monospace;
+    color: #00ff41; /* Matrix Green */
+    font-size: 0.75rem;
+    margin-bottom: 5px;
+}
+
+/* Card Styling - Removing Grays */
+.archive-card {
+    background: #050505; /* Near black */
+    border: 1px solid #111; /* Very subtle border */
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.archive-card:hover {
+    border-color: #00ff41;
+    background: #000;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 255, 65, 0.1);
+}
+
+.archive-img-box {
+    width: 150px;
+    height: 150px;
+    flex-shrink: 0;
+    border: 1px solid #222;
+    position: relative;
+    overflow: hidden;
+}
+
+.archive-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(100%) brightness(0.7);
+    transition: 0.5s ease;
+}
+
+.archive-card:hover img {
+    filter: grayscale(0%) brightness(1);
+}
+
+/* Meta Data */
+.album-id {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.65rem;
+    color: #333;
+}
+
+.album-name {
+    font-family: 'Inter', sans-serif;
+    font-weight: 800;
+    font-size: 1.1rem;
+    color: #fff;
+    margin: 10px 0;
+}
+
+.meta-item {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.75rem;
+    color: #555;
+    margin-bottom: 2px;
+}
+
+.highlight {
+    color: #aaa;
+}
+
+/* Status Badges */
+.status-badge {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.6rem;
+    padding: 1px 6px;
+    border: 1px solid;
+}
+
+.status-badge.stable { color: #00ff41; border-color: #00ff41; }
+.status-badge.blue_tape { color: #0084ff; border-color: #0084ff; }
+.status-badge.archived { color: #888; border-color: #444; }
+.status-badge.legacy { color: #ff0000; border-color: #ff0000; }
+
+/* The Matrix Scan Effect */
+.scan-line {
+    position: absolute;
+    top: -100%;
+    left: 0;
+    width: 100%;
+    height: 10px;
+    background: linear-gradient(to bottom, transparent, rgba(0, 255, 65, 0.3), transparent);
+    z-index: 5;
+}
+
+.archive-card:hover .scan-line {
+    animation: scan 2s linear infinite;
+}
+
+@keyframes scan {
+    0% { top: -10% }
+    100% { top: 110% }
+}
+
+/* Button override */
+.play-btn {
+    border-radius: 0 !important;
+    border: 1px solid #00ff41 !important;
+    color: #00ff41 !important;
+    font-family: 'JetBrains Mono', monospace !important;
+    font-size: 0.7rem !important;
+    background: transparent !important;
+}
+
+.play-btn:hover {
+    background: #00ff41 !important;
+    color: #000 !important;
+}
+
+/* Scrollbar styling for that dark feel */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #000; }
+::-webkit-scrollbar-thumb { background: #00ff41; }

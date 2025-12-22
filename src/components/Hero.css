@@ -1,0 +1,131 @@
+.hero-section {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background-color: #000;
+    overflow: hidden;
+    text-align: center;
+}
+
+.hero-bg-overlay {
+    position: absolute;
+    inset: 0;
+    background-image: url('assets/pic11.jpg');
+    background-size: cover;
+    background-position: center;
+    filter: grayscale(100%) brightness(0.2);
+    opacity: 0.5;
+    z-index: 1;
+}
+
+/* Choice Theme Overlays */
+.hero-section.red .hero-bg-overlay { filter: grayscale(100%) brightness(0.2) sepia(100%) hue-rotate(-50deg) saturate(5); }
+.hero-section.blue .hero-bg-overlay { filter: grayscale(100%) brightness(0.2) sepia(100%) hue-rotate(180deg) saturate(3); }
+
+.hero-content {
+    position: relative;
+    z-index: 10;
+    width: 100%;
+    max-width: 900px;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centers everything horizontally */
+}
+
+.hero-title {
+    font-family: 'Inter', sans-serif;
+    font-weight: 900;
+    font-size: clamp(2.8rem, 10vw, 5.5rem);
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: -2px;
+    line-height: 0.9;
+    margin-bottom: 1.5rem;
+}
+
+.hero-subtitle {
+    font-family: 'JetBrains Mono', monospace;
+    color: #888;
+    font-size: clamp(0.9rem, 2vw, 1.1rem);
+    max-width: 650px;
+    margin-bottom: 2.5rem;
+    line-height: 1.6;
+}
+
+/* THE BUTTON FIX */
+.hero-button-group {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.matrix-btn {
+    border: 1px solid var(--theme-color, #00ff41) !important;
+    color: var(--theme-color, #00ff41) !important;
+    background: transparent;
+    padding: 0.8rem 2rem !important;
+    font-family: 'JetBrains Mono', monospace;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    transition: all 0.3s ease;
+}
+
+.matrix-btn:hover {
+    background: var(--theme-color, #00ff41) !important;
+    color: #000 !important;
+    box-shadow: 0 0 20px var(--theme-color, rgba(0, 255, 65, 0.4));
+}
+
+.sub-btn {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.75rem;
+    color: #555;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.sub-btn:hover { color: #fff; }
+
+/* Dynamic Theme Colors */
+.hero-section.red { --theme-color: #ff0000; }
+.hero-section.blue { --theme-color: #007bff; }
+.hero-section.none { --theme-color: #00ff41; }
+
+.system-status {
+    font-family: 'JetBrains Mono', monospace;
+    color: var(--theme-color);
+    font-size: 0.7rem;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.dot {
+    height: 8px;
+    width: 8px;
+    background-color: var(--theme-color);
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 8px;
+}
+
+.scroll-indicator {
+    position: absolute;
+    bottom: 40px;
+    right: 40px;
+    font-family: 'JetBrains Mono', monospace;
+    color: #333;
+    font-size: 0.6rem;
+    letter-spacing: 4px;
+    writing-mode: vertical-rl;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(10px); }
+}

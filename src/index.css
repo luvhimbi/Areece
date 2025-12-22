@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+:root {
+  /* DEFAULT DARK (MATRIX) */
+  --bg-primary: #000000;
+  --bg-secondary: #0a0a0a;
+  --text-main: #00ff41;
+  --text-bright: #ffffff;
+  --border-color: #1a1a1a;
+  --glitch-filter: sepia(100%) hue-rotate(90deg) brightness(0.7);
+}
+
+[data-theme='light'] {
+  /* LIGHT MODE (SYSTEM BLUEPRINT) */
+  --bg-primary: #f0f0f0;
+  --bg-secondary: #e0e0e0;
+  --text-main: #0033ff; /* High-contrast blue instead of green */
+  --text-bright: #000000;
+  --border-color: #cccccc;
+  --glitch-filter: contrast(1.2) brightness(1.1);
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-bright);
+  transition: all 0.3s ease; /* Makes the transition smooth */
+}

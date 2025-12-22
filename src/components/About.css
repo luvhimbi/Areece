@@ -1,0 +1,89 @@
+.about-section {
+    background: #000000;
+    color: #fff;
+    padding: 100px 0;
+    border-top: 1px solid rgba(0, 255, 65, 0.1);
+}
+
+/* Image Styling */
+.about-image-container {
+    position: relative;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.areece-img {
+    filter: grayscale(100%) contrast(120%);
+    transition: all 0.5s ease;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.about-image-container:hover .areece-img {
+    filter: grayscale(0%) contrast(100%);
+    border-color: #00ff41;
+}
+
+/* Corner Accents */
+.frame-corner {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #00ff41;
+}
+
+.top-left { top: 0; left: 0; border-right: none; border-bottom: none; }
+.bottom-right { bottom: 0; right: 0; border-left: none; border-top: none; }
+
+/* Text Content */
+.data-tag {
+    font-family: 'JetBrains Mono', monospace;
+    color: #00ff41;
+    font-size: 0.75rem;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.about-title {
+    font-family: 'Inter', sans-serif;
+    font-weight: 900;
+    font-size: 2.8rem;
+    letter-spacing: -1px;
+    color: #fff;
+}
+
+.about-text-container {
+    border-left: 1px solid rgba(0, 255, 65, 0.3);
+    padding-left: 20px;
+}
+
+.about-text {
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #ccc;
+    margin-bottom: 1.5rem;
+}
+
+.text-green {
+    color: #00ff41;
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+/* Redefining Button for this section */
+.matrix-btn {
+    font-family: 'JetBrains Mono', monospace;
+    border: 1px solid #00ff41 !important;
+    color: #00ff41 !important;
+    padding: 10px 25px !important;
+    font-size: 0.9rem;
+    background: transparent;
+    border-radius: 0; /* Matrix is sharp, no rounded corners */
+}
+
+@media (max-width: 768px) {
+    .about-title { font-size: 2rem; }
+    .about-image-container { margin-bottom: 40px; }
+}

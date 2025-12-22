@@ -1,0 +1,86 @@
+.choice-section {
+    transition: all 0.5s ease;
+    padding: 40px 0; /* Reduced from 100px */
+    min-height: 400px; /* Reduced from 600px */
+    background: #000;
+}
+
+/* Background Shifts */
+.choice-section.blue { background: radial-gradient(circle, rgba(0,123,255,0.05) 0%, #000 100%); }
+.choice-section.red { background: radial-gradient(circle, rgba(255,0,0,0.05) 0%, #000 100%); }
+
+.matrix-title {
+    font-family: 'JetBrains Mono', monospace;
+    color: #fff;
+    letter-spacing: 5px;
+    font-size: 1.5rem; /* Slightly smaller to save space */
+}
+
+/* Pill Styling */
+.pill-box {
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.pill-box:hover { transform: scale(1.1); }
+
+.pill {
+    width: 60px;
+    height: 25px;
+    border-radius: 20px;
+    margin: 0 auto 8px; /* Reduced from 15px */
+    box-shadow: 0 0 20px rgba(255,255,255,0.1);
+}
+
+.blue-pill { background: #007bff; box-shadow: 0 0 30px #007bff; }
+.red-pill { background: #ff0000; box-shadow: 0 0 30px #ff0000; }
+
+.pill-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.7rem;
+    color: #555;
+    letter-spacing: 2px;
+}
+
+/* Track Cards */
+.track-card {
+    background: rgba(255,255,255,0.02);
+    border: 1px solid #111;
+    padding: 15px; /* Reduced from 20px */
+    text-align: left;
+    transition: 0.3s;
+}
+
+.track-card.blue { border-left: 3px solid #007bff; }
+.track-card.red { border-left: 3px solid #ff0000; }
+
+.track-id { font-size: 0.6rem; color: #444; font-family: 'JetBrains Mono'; }
+.track-meta { font-size: 0.75rem; color: #666; margin-top: 5px; }
+
+.status-line {
+    font-family: 'JetBrains Mono', monospace;
+    color: #00ff41;
+    font-size: 0.8rem;
+}
+
+.reset-btn {
+    background: transparent;
+    border: 1px solid #222;
+    color: #444;
+    font-family: 'JetBrains Mono';
+    font-size: 0.7rem;
+    padding: 5px 15px;
+}
+
+.reset-btn:hover { color: #fff; border-color: #fff; }
+
+/* Red Pill Glitch Animation */
+.choice-section.red .matrix-title {
+    animation: glitch 1s infinite;
+}
+
+@keyframes glitch {
+    0% { text-shadow: 2px 0 red, -2px 0 blue; }
+    50% { text-shadow: -2px 0 red, 2px 0 blue; }
+    100% { text-shadow: 2px 0 red, -2px 0 blue; }
+}
